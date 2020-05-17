@@ -6,5 +6,5 @@ La kodo de `voko-formiko` enhavas la transformskriptojn por krei kaj aktualigi l
 
 La stirreguloj estas en la XML-dosieroj de la dosierujo `ant/`. La [transformskriptoj](https://github.com/revuloj/voko-grundo/tree/master/xsl) por transformi unuopajn dosierojn laŭ la transformlingvo XSLT, troviĝas anstataŭe en `voko-grundo/xsl`.
 
-Per la dosiero `Dockerfile`, kreiĝas servujo, kiu enhavas ĉion bezonatan kunpakite. Ni uzas ĝin en [Github-agoj](https://github.com/revuloj/revo-fonto/tree/master/.github/workflows), kiuj el `revo-fonto` aktualigas la artikolojn kaj indeksojn regule. 
+Per la dosiero `Dockerfile`, kreiĝas procezujo, kiu enhavas ĉion bezonatan kunpakite. Ni uzas ĝin en [Github-agoj](https://github.com/revuloj/revo-fonto/tree/master/.github/workflows), kiuj el `revo-fonto` aktualigas la artikolojn kaj indeksojn regule. 
 
