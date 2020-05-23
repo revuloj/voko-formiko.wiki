@@ -6,6 +6,14 @@ Dum diurna aktualigo, ni nur aktualigas tiujn dosierojn, kiu ŝanĝiĝis de la l
 
 2. Ni prenas el la arĥivo la nunan staton kaj rekalkulas ĉiujn dosierojn. La rezulto nun estas en `revo/` kaj ni povas kompari.
 
-3. La diferenco estas eltrovata en [`ant/spegulo.xml`](https://github.com/revuloj/voko-formiko/blob/master/ant/spegulo.xml) per la celo `revo-diferenco` en du paŝoj. En la unua paŝo ni uzas la programon `rsync` kun la ŝaltilo `--checksum` por sinkronigi ĉiujn dosierojn, kiu enhave diferencas inter `tmp/revo/` kaj `revo/`. Rezulte dosieroj, kiuj estas enhave samaj havas pli malnovan dosier-tempon ol `tgz/.reftempo`. Tion ni eluzas por enpaki per la programo `tar` kun la ŝaltilo `--newer tgz/.reftempo` ĉiujn pli novajn dosierojn. Nun ni havas la diferencajn en unu pakaĵo.
+3. La diferenco estas eltrovata en [`ant/spegulo.xml`](https://github.com/revuloj/voko-formiko/blob/master/ant/spegulo.xml) per la celo `revo-diferenco` en du paŝoj:
+   - En la unua paŝo ni uzas la programon `rsync` kun la ŝaltilo `--checksum` por sinkronigi ĉiujn dosierojn, 
+     kiu enhave diferencas inter `tmp/revo/` kaj `revo/`. Rezulte dosieroj, kiuj estas enhave samaj havas pli 
+     malnovan dosier-tempon ol `tgz/.reftempo`. (protokolo en tar-revo-<dato>_<tempo>.log.rsync)
+   - Tion ni eluzas en la dua paŝo por enpaki per la programo `tar` kun la ŝaltilo `--newer tgz/.reftempo` ĉiujn 
+     pli novajn dosierojn. Nun ni havas la diferencajn en unu pakaĵo. (protokolo en tar-revo-<dato>_<tempo>.log)  
+
+    Ĉar ni konservas la du protokolojn eblas poste vidi, kiuj dosieroj diferencis (en la `rsync`-protokolo) kaj 
+    kiuj restis enhave samaj (en la `tar`-protokolo).
 
 4. Tiun pakaĵon ni ŝovas al la publika servilo kaj tie malpakas.
