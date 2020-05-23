@@ -1,0 +1,11 @@
+Dum diurna aktualigo, ni nur aktualigas tiujn dosierojn, kiu ŝanĝiĝis de la lasta fojo. (Enpaki kaj sendi ĉiujn al la publika servilo estus tro ampleksa!)
+
+Ĉar la aktualigo funkcias per Github-agoj, kiuj lanĉas nur efemeran servilon, ni ne povas konservi la lastan staton. Nur la arĥivo povas memori, de kie lastfoje ni aktualigis (`git tag nokta-formiko`). La eltrovo kaj aktualigo de la diferenco do funkcias tiel:
+
+1. Ni prenas el la arĥivo (per `git checkout`) la staton de la antaŭa aktualigo kaj elkalkulas ĉiujn dosierojn de la kadro, indekso kaj tezaŭro. La rezulton ni ŝovas al dosierujo `tmp/revo/` kaj memoras la tempon per flago-dosiero `tgz/.reftempo`.
+
+2. Ni prenas el la arĥivo la nunan staton kaj rekalkulas ĉiujn dosierojn. La rezulto nun estas en `revo/` kaj ni povas kompari.
+
+3. La diferenco estas eltrovata en `ant/spegulo.xml` per la celo `revo-diferenco` en du paŝoj. En la unua paŝo ni uzas la programon `rsync` kun la ŝaltilo `--checksum` por sinkronigi ĉiujn dosierojn, kiu enhave diferencas inter `tmp/revo/` kaj `revo/`. Rezulte dosieroj, kiuj estas enhave samaj havas pli malnovan dosier-tempon ol `tgz/.reftempo`. Tion ni eluzas por enpaki per la programo `tar` kun la ŝaltilo `--newer tgz/.reftempo` ĉiujn pli novajn dosierojn. Nun ni havas la diferencajn en unu pakaĵo.
+
+4. Tiun pakaĵon ni ŝovas al la publika servilo kaj tie malpakas.
