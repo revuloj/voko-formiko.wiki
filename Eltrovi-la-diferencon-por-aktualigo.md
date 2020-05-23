@@ -1,6 +1,6 @@
 Dum diurna aktualigo, ni nur aktualigas tiujn dosierojn, kiu ŝanĝiĝis de la lasta fojo. (Enpaki kaj sendi ĉiujn al la publika servilo estus tro ampleksa!)
 
-Ĉar la aktualigo funkcias per Github-agoj, kiuj lanĉas nur efemeran servilon, ni ne povas konservi la lastan staton. Nur la arĥivo povas memori, de kie lastfoje ni aktualigis (`git tag nokta-formiko`). La eltrovo kaj aktualigo de la diferenco do funkcias tiel:
+Ĉar la aktualigo funkcias per Github-agoj, kiuj lanĉas nur efemeran servilon, ni ne povas konservi la lastan staton. Nur la arĥivo `revo-fonto` povas memori, de kie lastfoje ni aktualigis (`git tag nokta-formiko`). La eltrovo kaj aktualigo de la diferenco do funkcias tiel:
 
 1. Ni prenas el la arĥivo (per `git checkout`) la staton de la antaŭa aktualigo kaj elkalkulas ĉiujn dosierojn de la kadro, indekso kaj tezaŭro. La rezulton ni ŝovas al dosierujo `tmp/revo/` kaj memoras la tempon per flago-dosiero `tgz/.reftempo`.
 
