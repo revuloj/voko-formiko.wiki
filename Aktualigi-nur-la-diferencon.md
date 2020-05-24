@@ -26,4 +26,4 @@ Dum diurna aktualigo, ni nur aktualigas tiujn dosierojn, kiu ŝanĝiĝis de la l
 
 (`ant/redaktoservo-docker.xml`, celo `srv-servo-github-art`)
 
-La tuja aktualigo post akcepto de artikolŝanĝoj funkcias laŭ alia maniero, sed ankaŭ uzante arĥivo-markon (`git tag hora-formiko`). Per la git-protokolo ni eltrovas, kiuj artikoloj ŝanĝiĝis post tiu marko, transformas ilin al HTML, aktualigas la historio-dosierojn kaj sendas la triopojn el artikol-fonto, -historio kaj prezento-paĝo   pakite al la publika servo.
+La tuja aktualigo post akcepto de artikolŝanĝoj funkcias laŭ alia maniero, sed ankaŭ uzante arĥivo-markon (`git tag hora-formiko`). Per la git-protokolo ni eltrovas, kiuj artikoloj ŝanĝiĝis post tiu marko, transformas ilin al HTML, aktualigas la historio-dosierojn kaj sendas la triopojn el artikol-fonto, -historio kaj prezento-paĝo   pakite al la publika servo (`ant/spegulo.xml`, celo `revo-tar-art-hst`).
