@@ -1,6 +1,6 @@
 ## diurna aktualigo
 
-(`ant/redaktoservo-docker.xml`, celo `srv-servo-github-diurne`)
+([`ant/redaktoservo-docker.xml`](https://github.com/revuloj/voko-formiko/blob/master/ant/redaktoservo-docker.xml), celo `srv-servo-github-diurne`)
 
 Dum diurna aktualigo, ni nur aktualigas tiujn dosierojn, kiu ŝanĝiĝis de la lasta fojo. (Enpaki kaj sendi ĉiujn al la publika servilo estus tro ampleksa!)
 
@@ -24,6 +24,6 @@ Dum diurna aktualigo, ni nur aktualigas tiujn dosierojn, kiu ŝanĝiĝis de la l
 
 ## tuja aktualigo
 
-(`ant/redaktoservo-docker.xml`, celo `srv-servo-github-art`)
+([`ant/redaktoservo-docker.xml`](https://github.com/revuloj/voko-formiko/blob/master/ant/redaktoservo-docker.xml), celo `srv-servo-github-art`)
 
-La tuja aktualigo post akcepto de artikolŝanĝoj funkcias laŭ alia maniero, sed ankaŭ uzante arĥivo-markon (`git tag hora-formiko`). Per la git-protokolo ni eltrovas, kiuj artikoloj ŝanĝiĝis post tiu marko, transformas ilin al HTML, aktualigas la historio-dosierojn kaj sendas la triopojn el artikol-fonto, -historio kaj prezento-paĝo   pakite al la publika servo (`ant/spegulo.xml`, celo `revo-tar-art-hst`).
+La tuja aktualigo post akcepto de artikolŝanĝoj funkcias laŭ alia maniero, sed ankaŭ uzante arĥivo-markon (`git tag hora-formiko`). Per la git-protokolo ni eltrovas, kiuj artikoloj ŝanĝiĝis post tiu marko, transformas ilin al HTML, aktualigas la historio-dosierojn kaj sendas la triopojn el artikol-fonto, -historio kaj prezento-paĝo   pakite al la publika servo ([`ant/spegulo.xml`]((https://github.com/revuloj/voko-formiko/blob/master/ant/spegulo.xml), celo `revo-tar-art-hst`).
